@@ -10,4 +10,4 @@ class TruckStop(models.Model):
     longitude = models.FloatField()
 
     class Meta:
-        db_table = 'fuel_api_truckstop' # Matches your existing table
+        db_table = 'fuel_api_truckstop'
