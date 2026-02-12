@@ -1,0 +1,30 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyd
+*.so
+
+# C extensions
+*.egg-info/
+.coverage
+.pytest_cache/
+
+# Environments
+.env
+venv/
+env/
+
+# Django stuff:
+*.log
+*.pot
+*.mo
+*.po
+/media
+/static
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
